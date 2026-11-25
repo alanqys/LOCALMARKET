@@ -23,7 +23,7 @@ export default function Cadastro({ ir, usuario, setUsuario }) {
 
       <View style={{ width: '100%' }}>
         <Campo placeholder="Nome" value={nome} onChangeText={setNome} />
-        <Campo placeholder="Email" value={email} onChangeText={setEmail} keyboardType="email-address" autoCapitalize="none" />
+        <Campo placeholder="E-mail" value={email} onChangeText={setEmail} keyboardType="email-address" autoCapitalize="none" />
         <Campo placeholder="Senha" value={senha} onChangeText={setSenha} secureTextEntry />
         <Botao titulo="Cadastrar" aoPressionar={cadastrar} />
       </View>
