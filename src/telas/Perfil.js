@@ -6,12 +6,10 @@ import Campo from '../componentes/Campo';
 import Botao from '../componentes/Botao';
 
 export default function Perfil({ ir, usuario, setUsuario }) {
-  const [dados, setDados] = useState(usuario); // cópia editável do usuário recebido
+  const [dados, setDados] = useState(usuario);
 
-  // atualiza só o campo digitado, mantendo os outros
   const editar = (campo) => (valor) => setDados({ ...dados, [campo]: valor });
 
-  // só ao salvar o objeto usuário do App é atualizado
   const salvar = () => {
     setUsuario(dados);
     Alert.alert('Pronto!', 'Dados atualizados.');
